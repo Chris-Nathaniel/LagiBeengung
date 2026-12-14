@@ -21,7 +21,7 @@ MENU_TEXT = (
 print(MENU_TEXT)
 MODEL_TYPE = input("Enter Model: ")
 while MODEL_TYPE not in ['lstm', 'transformer', 'mlp']:
-    input("Enter Model: ")
+    MODEL_TYPE = input("Enter Model: ")
 
 BASE_DIR = Path(__file__).resolve().parent
 MODEL_DIR = BASE_DIR / "Models"
