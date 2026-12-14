@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated model artifacts
+Models/indobert_intent_model/
+Models/*.keras
+Models/*.pkl
+Models/*.safetensors
+Models/*.pt
+Models/*.pth
+
+# Local editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db

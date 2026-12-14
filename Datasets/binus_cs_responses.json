@@ -1,0 +1,86 @@
+{
+  "sapaan": {
+    "kategori": "Percakapan Umum",
+    "respons": "Halo! Aku asisten virtual layanan mahasiswa. Ada yang bisa aku bantu soal KRS, jadwal, pembayaran, akun, atau layanan kampus lainnya?"
+  },
+  "terima_kasih": {
+    "kategori": "Percakapan Umum",
+    "respons": "Sama-sama! Kalau masih ada yang ingin ditanyakan, langsung chat aku lagi ya."
+  },
+  "perpisahan": {
+    "kategori": "Percakapan Umum",
+    "respons": "Sampai jumpa! Semangat kuliahnya, dan jangan ragu chat lagi kalau butuh bantuan."
+  },
+  "krs_enrollment": {
+    "kategori": "Informasi Akademik & Layanan",
+    "respons": "Untuk urusan enrollment/KRS, cek periode dan ketentuannya di kalender akademik pada [LINK_PORTAL_MAHASISWA]. Jika kelas penuh, mata kuliah tidak muncul, atau perlu perubahan rencana studi, ajukan ke bagian akademik program studi kamu sebelum masa perubahan berakhir: [KONTAK_AKADEMIK]."
+  },
+  "jadwal_akademik": {
+    "kategori": "Informasi Akademik & Layanan",
+    "respons": "Jadwal kuliah, ujian, dan kalender akademik bisa kamu lihat di [LINK_PORTAL_MAHASISWA] pada menu jadwal. Kalau ada jadwal bentrok atau perubahan mendadak, hubungi bagian akademik: [KONTAK_AKADEMIK]."
+  },
+  "nilai_transkrip": {
+    "kategori": "Informasi Akademik & Layanan",
+    "respons": "Nilai, KHS, dan transkrip sementara dapat dilihat di [LINK_PORTAL_MAHASISWA] setelah nilai dipublikasikan. Jika ada nilai yang kosong atau menurutmu keliru, ajukan pengecekan/banding melalui [PROSEDUR_BANDING_NILAI] dalam batas waktu yang ditentukan."
+  },
+  "info_biaya_kuliah": {
+    "kategori": "Pembayaran",
+    "respons": "Rincian tagihan, nomor virtual account, metode pembayaran, dan batas waktu pembayaran tersedia di [LINK_PORTAL_MAHASISWA] menu keuangan. Untuk cicilan atau keringanan, silakan ajukan ke bagian keuangan: [KONTAK_KEUANGAN]."
+  },
+  "masalah_pembayaran": {
+    "kategori": "Pembayaran",
+    "respons": "Maaf atas kendalanya. Siapkan bukti pembayaran (nominal, tanggal, bank) dan kirim ke bagian keuangan melalui [KONTAK_KEUANGAN] agar bisa diverifikasi. Pembayaran yang sudah berhasil biasanya perlu waktu untuk tercatat di sistem; jika lewat dari [BATAS_WAKTU_VERIFIKASI], segera hubungi staf."
+  },
+  "refund_dana": {
+    "kategori": "Refund & Pengembalian",
+    "respons": "Pengajuan pengembalian dana dilakukan melalui [FORMULIR_REFUND] dengan melampirkan bukti pembayaran dan data rekening. Ketentuan, potongan biaya (jika ada), dan lama proses mengikuti kebijakan keuangan kampus: [KONTAK_KEUANGAN]."
+  },
+  "akun_login_password": {
+    "kategori": "Manajemen Akun",
+    "respons": "Coba gunakan fitur 'Lupa Password' di halaman login [LINK_LOGIN] untuk mengatur ulang sandi. Jika akun terkunci/nonaktif atau OTP tidak masuk, hubungi helpdesk IT: [KONTAK_HELPDESK_IT] dengan menyertakan NIM dan nama lengkap."
+  },
+  "akun_ubah_data": {
+    "kategori": "Manajemen Akun",
+    "respons": "Perubahan data pribadi (nama, kontak, alamat, dll.) umumnya diajukan melalui [LINK_PORTAL_MAHASISWA] atau formulir perubahan data dengan dokumen pendukung. Untuk koreksi data resmi seperti nama atau tanggal lahir, hubungi bagian akademik: [KONTAK_AKADEMIK]."
+  },
+  "status_dokumen": {
+    "kategori": "Pelacakan & Permohonan",
+    "respons": "Status pengajuan surat/dokumen bisa kamu cek dengan nomor tiket di [LINK_STATUS_PENGAJUAN]. Jika sudah melewati estimasi waktu [ESTIMASI_PROSES], hubungi bagian layanan mahasiswa: [KONTAK_LAYANAN_MAHASISWA]."
+  },
+  "permohonan_surat": {
+    "kategori": "Pelacakan & Permohonan",
+    "respons": "Permohonan surat (keterangan aktif, rekomendasi, legalisir, duplikat kartu mahasiswa, dll.) diajukan lewat [LINK_PERMOHONAN_SURAT] dengan melengkapi persyaratan dan formulirnya. Estimasi proses dan biaya (jika ada) tertera pada halaman tersebut."
+  },
+  "cuti_administrasi": {
+    "kategori": "Informasi Akademik & Layanan",
+    "respons": "Cuti akademik, pindah program studi, dan pengunduran diri memiliki syarat serta batas waktu pengajuan tertentu. Lihat panduan akademik di [LINK_PANDUAN_AKADEMIK] dan konsultasikan dengan dosen wali atau bagian akademik: [KONTAK_AKADEMIK]."
+  },
+  "beasiswa": {
+    "kategori": "Informasi Akademik & Layanan",
+    "respons": "Informasi jenis beasiswa, syarat, jadwal pendaftaran, dan pengumuman tersedia di [LINK_BEASISWA]. Siapkan dokumen pendukung seperti transkrip dan surat keterangan sesuai ketentuan masing-masing beasiswa."
+  },
+  "magang_karier": {
+    "kategori": "Informasi Akademik & Layanan",
+    "respons": "Informasi program magang, lowongan, job fair, dan konsultasi karier tersedia melalui [LINK_CAREER_CENTER]. Untuk konversi SKS dan laporan magang, ikuti panduan magang program studi kamu."
+  },
+  "fasilitas_kampus": {
+    "kategori": "Informasi Akademik & Layanan",
+    "respons": "Informasi fasilitas dan jam operasional (perpustakaan, lab, ruang belajar, parkir, dll.) dapat dilihat di [LINK_INFO_FASILITAS]. Jam layanan bisa berbeda tiap kampus dan hari libur."
+  },
+  "masalah_teknis": {
+    "kategori": "Komplain & Dukungan Teknis",
+    "respons": "Maaf atas kendalanya. Coba muat ulang halaman, bersihkan cache/ganti browser, dan cek koneksi internet. Jika masih bermasalah, kirim tangkapan layar error beserta NIM ke helpdesk IT: [KONTAK_HELPDESK_IT]."
+  },
+  "komplain_layanan": {
+    "kategori": "Komplain & Dukungan Teknis",
+    "respons": "Terima kasih sudah menyampaikan, dan maaf atas ketidaknyamanannya. Silakan kirim keluhanmu lengkap dengan kronologi dan bukti pendukung melalui [LINK_FORM_KELUHAN] agar bisa ditindaklanjuti oleh pihak terkait."
+  },
+  "hubungi_staf": {
+    "kategori": "Komplain & Dukungan Teknis",
+    "respons": "Baik, kamu bisa menghubungi staf layanan mahasiswa melalui [KONTAK_LAYANAN_MAHASISWA] pada jam layanan [JAM_LAYANAN]. Aku juga bisa meneruskan percakapan ini ke petugas jika tersedia."
+  },
+  "di_luar_topik": {
+    "kategori": "Di Luar Topik",
+    "respons": "Maaf, pertanyaan itu di luar layanan yang bisa aku bantu. Aku fokus membantu urusan mahasiswa seperti KRS, jadwal, nilai, pembayaran, akun, dan layanan kampus. Ada hal lain terkait itu?"
+  }
+}
