@@ -203,14 +203,16 @@ def chat_bot(text):
     print("Confidence:", f"{confidence:.2%}")
     print("Response", response)
 
+    return intent
+
 
 if __name__ == "__main__":
     start_chat_bot = 1
     while start_chat_bot == 1:
         text = input("Enter prompt: ")
-        chat_bot(text)
+        intent = chat_bot(text)
         
-        if text == "exit":
+        if intent == "perpisahan":
             start_chat_bot = 0
 
         
