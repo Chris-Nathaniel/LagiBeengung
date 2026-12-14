@@ -11,7 +11,14 @@ from transformers import AutoModelForSequenceClassification, AutoTokenizer
 # ============================================================
 # CONFIGURATION
 # ============================================================
-
+print("\n\nStarting Chatbot....\n")
+MENU_TEXT = (
+    "Menu Choice:\n"
+    "  1. mlp\n"
+    "  2. lstm\n"
+    "  3. transformer"
+)
+print(MENU_TEXT)
 MODEL_TYPE = input("Enter Model: ")
 while MODEL_TYPE not in ['lstm', 'transformer', 'mlp']:
     input("Enter Model: ")
@@ -199,7 +206,6 @@ def chat_bot(text):
 
 if __name__ == "__main__":
     start_chat_bot = 1
-
     while start_chat_bot == 1:
         text = input("Enter prompt: ")
         chat_bot(text)
