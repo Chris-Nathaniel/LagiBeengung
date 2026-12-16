@@ -29,7 +29,7 @@ Chatbot Engine (backend/chatbot_engine.py) [Anggota 5]
 | Anggota 1 | Evan | MLP Development, Unit Test, PM & Docs Coordinator | `Models/train-mlp.ipynb`, `tests/test_preprocessing.py`, `README.md`, `docs/` |
 | Anggota 2 | Dillend | Data Engineering, NLP Preprocessing & Data Quality | `Datasets/`, `helper.py` |
 | Anggota 3 | Gibran | LSTM Development, Baseline & Evaluation Script | `Models/train-LSTM.ipynb`, `Models/eval_compare.py` |
-| Anggota 4 | TBD (Konfirmasi Tim) | IndoBERT Development, Research Foundation & Comparison | `Models/train-transformer.ipynb` |
+| Anggota 4 | Chris | IndoBERT Development, Research Foundation & Comparison | `Models/train-transformer.ipynb` |
 | Anggota 5 | Kenzen | Chatbot Engine, Thresholding, Fallback & Integration Test | `backend/chatbot_engine.py`, `tests/test_integration.py` |
 | Anggota 6 | Russel | Streamlit UI, System Testing, UAT & Deployment | `app.py`, `tests/uat_checklist.md` |
 
