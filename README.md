@@ -26,7 +26,7 @@ Chatbot Engine (backend/chatbot_engine.py) [Anggota 5]
 
 | Anggota | Nama | Peran Utama | File / Folder Utama |
 | :--- | :--- | :--- | :--- |
-| Anggota 1 | Evan Febrian Atmadja | MLP Development, Unit Test, PM & Docs Coordinator | `Models/train-mlp.ipynb`, `tests/test_preprocessing.py`, `README.md`, `docs/` |
+| Anggota 1 | Evan | MLP Development, Unit Test, PM & Docs Coordinator | `Models/train-mlp.ipynb`, `tests/test_preprocessing.py`, `README.md`, `docs/` |
 | Anggota 2 | Dillend | Data Engineering, NLP Preprocessing & Data Quality | `Datasets/`, `helper.py` |
 | Anggota 3 | Gibran | LSTM Development, Baseline & Evaluation Script | `Models/train-LSTM.ipynb`, `Models/eval_compare.py` |
 | Anggota 4 | TBD (Konfirmasi Tim) | IndoBERT Development, Research Foundation & Comparison | `Models/train-transformer.ipynb` |
