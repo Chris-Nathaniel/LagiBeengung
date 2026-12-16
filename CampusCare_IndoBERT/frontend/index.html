@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asisten Layanan Mahasiswa — Chatbot Akademik</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="app-shell">
+    <!-- SIDEBAR KIRI: Brand, Status, Kategori Layanan -->
+    <aside class="sidebar-left">
+      <div class="brand">
+        <div class="brand-avatar" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <rect x="4" y="4" width="40" height="40" rx="14" fill="url(#botGrad)" />
+            <rect x="13" y="16" width="22" height="17" rx="7" fill="#FFFFFF" />
+            <circle cx="19.5" cy="24" r="2.2" fill="#0F172A" />
+            <circle cx="28.5" cy="24" r="2.2" fill="#0F172A" />
+            <path d="M20.5 28.2C22 29.8 26 29.8 27.5 28.2" stroke="#0EA5E9" stroke-width="2.1" stroke-linecap="round" />
+            <line x1="24" y1="10" x2="24" y2="16" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" />
+            <circle cx="24" cy="9.5" r="2.6" fill="#FDE047" />
+            <defs>
+              <linearGradient id="botGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#22D3EE" />
+                <stop offset="1" stop-color="#2563EB" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div>
+          <span class="brand-title">CampusCare Bot</span>
+          <span class="brand-sub">Layanan Mahasiswa BINUS</span>
+        </div>
+      </div>
+
+      <div class="section-block nav-block">
+        <div class="section-label">Kategori Layanan</div>
+        <nav class="cat-list" id="category-nav" aria-label="Kategori layanan mahasiswa">
+          <!-- Diisi otomatis oleh script.js -->
+        </nav>
+      </div>
+
+    </aside>
+
+    <!-- PANEL TENGAH: CHAT INTERFACE -->
+    <main class="chat-panel">
+      <header class="chat-header">
+        <div class="chat-header-left">
+          <div class="status-avatar" aria-hidden="true">
+            <svg viewBox="0 0 40 40" fill="none">
+              <circle cx="20" cy="20" r="18" fill="#E0F2FE" />
+              <rect x="10" y="13" width="20" height="15" rx="6" fill="#0EA5E9" />
+              <circle cx="16.2" cy="20" r="1.9" fill="#FFFFFF" />
+              <circle cx="23.8" cy="20" r="1.9" fill="#FFFFFF" />
+              <path d="M17 23.5C18.3 24.8 21.7 24.8 23 23.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div>
+            <h1>Asisten Virtual Mahasiswa</h1>
+            <p class="chat-header-sub">
+              <strong>IndoBERT</strong> &middot; 21 intent
+            </p>
+          </div>
+        </div>
+
+        <div class="controls">
+        <span id="conn-pill" role="status" class="conn-pill conn-wait"><span class="dot"></span><span id="conn-text">Menghubungkan</span></span>
+        <button type="button" id="reset-chat" class="btn-outline">Chat Baru</button></div>
+      </header>
+
+      <div id="chat-messages" class="chat-messages" aria-live="polite">
+        <!-- Pesan chat muncul di sini -->
+      </div>
+
+      <div class="quick-prompts" id="quick-prompts" aria-label="Pertanyaan cepat">
+        <!-- Quick prompt chips diisi oleh script.js -->
+      </div>
+
+      <form id="chat-form" class="chat-composer">
+        <input
+          type="text"
+          id="chat-input" maxlength="1000" required
+          autocomplete="off"
+          placeholder="Tanyakan seputar KRS, jadwal, pembayaran, akun, surat, atau beasiswa..."
+          aria-label="Ketik pesan Anda"
+        />
+        <button type="submit" id="send-button" class="btn-send">
+          <span>Kirim</span>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17.5 2.5L9.2 10.8" />
+            <path d="M17.5 2.5L12.2 17.5L9.2 10.8L2.5 7.8L17.5 2.5Z" />
+          </svg>
+        </button>
+      </form>
+      <p class="notice">Panduan umum. Jangan kirim kata sandi, OTP, atau data pribadi.</p>
+    </main>
+
+    <!-- SIDEBAR KANAN: REFERENSI 21 INTENT & INSPEKTOR -->
+    <aside class="sidebar-right">
+      <div class="right-header">
+        <h2>Daftar Intent</h2>
+        <span class="count-badge">21 Kelas</span>
+      </div>
+
+      <input
+        type="search"
+        id="intent-search"
+        class="intent-search"
+        placeholder="Cari intent (mis. krs, beasiswa, refund)..."
+        aria-label="Cari kategori intent"
+      />
+
+      <div id="intent-inspector" class="inspector-card">
+        <div class="inspector-title">Deteksi Terakhir</div>
+        <div id="last-intent-name" class="inspector-intent">Belum ada pesan</div>
+        <div class="inspector-meta">
+          <span id="last-intent-cat">Kategori: -</span>
+          <span id="last-intent-conf">Confidence: --%</span>
+        </div>
+      </div>
+
+      <div class="intent-hint">Pilih intent untuk mengirim contoh pertanyaan.</div>
+
+      <div id="intent-list" class="intent-list">
+        <!-- 21 intent dirender otomatis oleh script.js -->
+      </div>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
